@@ -1,4 +1,4 @@
-##With functions turtle have and how to use them
+## Witch functions Turtle have and how to use them
 
 ### Forward
 The method signature is `forward(value)`. This method draws a line forward the size passed as the value argument.
