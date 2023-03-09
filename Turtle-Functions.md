@@ -65,3 +65,5 @@ The method signature is turtleCommandsList(actionList). This method receives a J
 ```
 
 The action tells which method will be triggered and the parameters are the arguments passed to the method. Note that the action has the same name as the method with the suffix `Action`. Passing the list correctly, it'll be executed command by command in the same order as they are passed on the array.
+
+To more details about the implementation check the examples code here: https://github.com/x-turtle/xturtle/blob/master/examples.js
